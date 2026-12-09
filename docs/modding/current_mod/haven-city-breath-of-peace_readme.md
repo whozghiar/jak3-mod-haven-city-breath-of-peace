@@ -39,6 +39,10 @@ Vanilla touch points, each marked `MOD haven-city-breath-of-peace`:
 Jak 3's `cgo-file` finds a new `.gc` by name under `goal_src/jak3` (`set-gsrc-folder!` indexes the
 tree), so `game.gp` needs no change.
 
+The mod's two covers (AGENTS.md rule 9) are `docs/img/mod/mod_cover_opengoal.png`, the launcher's card in 4:5,
+and `mod_cover_youtube.png`, the YouTube thumbnail and the launcher's mod page in 16:9: a capture of
+the city at peace with the title in Ottselesque.
+
 ## 3. How it works
 
 ### 3.1 Who spawns where
